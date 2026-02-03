@@ -11,6 +11,6 @@ public class MyCronJob {
     // Ejecuta cada 10 segundos (expresión cron: segundo, minuto, hora, día del mes, mes, día de la semana)
     @Scheduled(cron = "*/3 * * * * *")
     public void ejecutarTarea() {
-        System.out.println("Ejecutando cron job: " + System.currentTimeMillis());
+        System.out.println("[CRON JOB] Tarea ejecutada - " + new java.text.SimpleDateFormat("yyyy-MM-dd HH:mm:ss").format(new java.util.Date()));
     }
 }
